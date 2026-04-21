@@ -1,7 +1,7 @@
 # 🧠 NexusMemory AI
 ### *The Intelligent Conversational Agent with Long-Term Semantic Memory*
 
-![Main Architecture](./architecture.png)
+![Main Architecture](/frontend/public/project_flow.png)
 
 ---
 
