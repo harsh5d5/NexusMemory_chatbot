@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+.env
+
+# Next.js
+node_modules/
+.next/
+out/
+build/
+
+# Database
+chroma_db/
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
